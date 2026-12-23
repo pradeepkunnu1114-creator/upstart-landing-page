@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpStartInterns - Empowering Your Digital Journey</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="UpStartInterns Logo" class="logo__img">
+                <span>UpStartInterns</span>
+            </a>
+            <nav class="nav" id="nav">
+                <button class="nav__close" id="navClose">&times;</button>
+                <ul class="nav__list">
+                    <li><a href="#home">Home</a></li>
+                    <li>Features</li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav__toggle" id="navToggle">&#9776;</button>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container hero__container">
+            <div class="hero__text">
+                <h1>Transforming Ideas into Digital Reality</h1>
+                <p class="hero__subtitle">We build thoughtful digital experiences that help businesses grow and connect with their audiences.</p>
+                <a href="#contact" class="btn btn--primary">Get Started</a>
+            </div>
+            <div class="hero__image">
+                <img src="https://images.unsplash.com/photo-1542744094-dcb426903a3c?w=600&h=400&fit=crop" alt="Team working together on digital project" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>Why Choose Us</h2>
+            <div class="features__grid">
+                <div class="feature-card">
+                    <div class="feature-card__icon">⚡</div>
+                    <h3>Fast Performance</h3>
+                    <p>Our websites load in milliseconds, keeping your visitors engaged and improving your search rankings.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card__icon">🎯</div>
+                    <h3>Targeted Design</h3>
+                    <p>Every element is crafted with your audience in mind, driving conversions and meaningful engagement.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card__icon">🔒</div>
+                    <h3>Secure Solutions</h3>
+                    <p>Built with security best practices to protect your data and maintain customer trust.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="container">
+            <div class="about__content">
+                <div class="about__text">
+                    <h2>About Our Journey</h2>
+                    <p>Founded in 2020, UpStartInterns began with a simple mission: help businesses tell their story through exceptional digital experiences.</p>
+                    <p>Today, we're a team of designers, developers, and strategists who've helped over 200 clients transform their online presence. From startups to established enterprises, we bring fresh perspectives and proven methodologies to every project.</p>
+                    <a href="#contact" class="btn btn--secondary">Learn More</a>
+                </div>
+                <div class="about__image">
+                    <img src="https://images.unsplash.com/photo-1521737604893-d14cc53323d4?w=500&h=400&fit=crop" alt="Our team in the office" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2>Client Success Stories</h2>
+            <div class="testimonials__grid">
+                <blockquote class="testimonial">
+                    <p>"UpStartInterns transformed our online presence. Their attention to detail and creative approach exceeded our expectations."</p>
+                    <cite>- Maya Chen, TechStart Innovations</cite>
+                </blockquote>
+                <blockquote class="testimonial">
+                    <p>"The new website increased our conversion rate by 45%. The team was professional and delivered exactly what we needed."</p>
+                    <cite>- James Rodriguez, GreenLeaf Organics</cite>
+                </blockquote>
+                <blockquote class="testimonial">
+                    <p>"Working with UpStartInterns was seamless from start to finish. Their expertise and responsiveness made the entire process effortless."</p>
+                    <cite>- Sarah Kim, Global Finance Corp</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Ready to Start Your Project?</h2>
+            <p>Contact us today and let's bring your vision to life.</p>
+            <div class="contact__grid">
+                <div class="contact__info">
+                    <div class="contact__item">
+                        <h3>Email</h3>
+                        <p>hello@upstartinterns.example.com</p>
+                    </div>
+                    <div class="contact__item">
+                        <h3>Phone</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="contact__item">
+                        <h3>Address</h3>
+                        <p>123 Innovation Drive, San Francisco, CA 94105</p>
+                    </div>
+                </div>
+                <form class="contact__form" action="#" method="POST">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn--primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__brand">
+                <img src="logo.png" alt="UpStartInterns Logo" class="logo__img">
+                <p>Empowering your digital journey since 2020</p>
+            </div>
+            <div class="footer__links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <p class="footer__copy">&copy; 2024 UpStartInterns. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
